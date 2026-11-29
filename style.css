@@ -1,0 +1,177 @@
+*, *::before, *::after{ 
+    /*before:memilih elemen semu sebelum isi elemen*/
+    /*after:....................sesudah isi elemen*/
+    box-sizing: border-box;
+    margin: 0; /*mengatur jarak luar bawaan elemen*/
+    padding: 0; /*mengatur jarak bawaan elemen*/
+}
+
+/*menginput yang ada didalam tag body di html*/
+body{ 
+    font-family: "Silkscreen", sans-serif;/*memilih font untuk tampilan web, disini menggunakan silkscreen yang dihubungkan pada html menggunakan google font*/
+    font-size: 1rem; /*ukuran font, 1rem setara 16px*/
+    line-height: 1.5; /*jarak antar baris*/
+    color: #12a23e;/*mengatur warna tulisan*/
+    background: #efe7c3;/*......warna background*/
+}
+
+a {color: #decfce;} /*hanya berlaku untuk 'a'*/
+
+h1, h2, h3 {line-height: 1.3;}/*untuk mengatur jarak antar baris pada judul*/
+/*h1: judul utama, h2:judul bagian, h3: sub judu*/l
+p {margin-bottom: 16px;} /*buat paragraf dengan jarak 16 px, margin bottom mengatur jarak pada bagian bawah*/
+
+.wrap{ /*ada didalam class*/
+    max-width: 960px;/*mengatur lebar maksimal konten, sebesar 960 px*/
+    margin: 0 auto; /*angka 0 menunjukan margin atas dan bawah sebesar 0, sedangkan auto: margin kiri dan kanan menyesuaikan secara otomatis*/
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); /*mengatur jarak sebelah kiri*/
+    padding-right: max(16px, env(safe-area-inset-right, 0px));/*mengatur jarak sebelah kanan*/
+}
+/*mengatur header website*/
+.site-header{/*untuk menampilkan bagian kepala header*/
+    background: #1f1f3a;/*memberi warna pada latar belakang header*/
+    border-bottom: 4px solid #e6edf4;/*memberi garis pada bagian bawah*/
+}
+.header-isi{/*untuk menampilkan isi header*/
+    display: flex;/*mengatur tata letak flexbox yang digunakan untuk mengatur posisi elemen agar lebih mudah disusun secara horizontal*/
+    flex-wrap: wrap;/*menginzinkan elemen berpindah ke baris berikutnya jika ruang tidak mencukupi*/
+    justify-content: space-between;/*mengatur jarak antara elem agar berada di sisi yang berlawanan*/
+    align-items: center;/*mengatur posisi elemen agar sejajar ditengah secara vertikal*/
+    gap: 16px;/*memberi jarak sebesar 16 px antar elemen flexbox*/
+    padding-top: 16px;
+    padding-bottom: 16px;
+    /*2 baris di atas untuk mengatur jarak dalam antarab atas dan bawah masing2 sebesar 16px*/
+}
+
+.brand{/*class yang ada di html*/
+    font-size: 1.5rem;/*mengatur ukuran tulisan*/
+    font-weight: 700;/*membuat tulisan menjadi tebal*/
+    color: #ffd23f;/*mengubah warna tulisan*/
+    text-decoration:none;/*menghilangkan garis bawah pada tautan*/
+}
+
+.menu{/*class yang ada di html*/
+    display: flex;/*membuat menu tersusun secara horizontal*/
+    flex-wrap: wrap;/*untuk perpindahan baris jika ruang tidak mencukupi*/
+    gap: 24px;/*memberikan jarak antar menu sebesar 24px*/
+    list-style: none;/*menghilangkan  tanda bullet atau titik pada daftar*/
+}
+
+.menu a{
+    color: #f4f0e6;/*warna putih*/
+    text-decoration: none;/*garis bawah tautan dihilangkan*/
+}
+.menu a:hover,/*mengubah warna tulisan ketika kursor diarahkan ke menu*/
+.menu a:focus-visible{color: #ffd23f;}/*mengubah warna ketika pengguna menavigasi menggunakan tombol tab*/
+
+.hero{/*dari class hero*/
+    padding-top:96px;/*memberikan jarak dalam bagian atas sebesar 96px*/
+    padding-bottom:64px;/*memberikan jarak dalam bagian bawah sebesar 64px*/
+    border-bottom: 4px solid #f4f0e6;/*memberikan garis pembatas pada bagian bawah hero*/
+}
+
+.hero h1{/*hanya mengatur h1 yang ada di class hero [ada html*/
+    font-size: 3rem;/*ukuran font*/
+    color: #ffd23f;/*warna font*/
+    margin-bottom: 24px;/*batas luar*/
+}
+.lead{/*dari class html*/
+    max-width: 40ch;/*membatasi lebar teks berdasarkan ukuran karakter*/
+    color: #c9c6d9;/*memberi warna abu abu keunguan*/
+}
+
+.layout{/*dari class layout html*/
+    display: grid;/*untuk mengaktifkan sistem tata letak css grid, untuk mmbagi halaman menjadi beberapa kolom atau baris*/
+    grid-template-columns: 2fr 1fr;/*membagi halaman menjadi 2 kolom dgn perbandingan 2:1*/
+    gap: 32px;/*memberi jarak antar kolom sebesar 32px*/
+    padding-top: 64px;/*memberi jarak pada bagian atas sebesar 64px*/
+    padding-bottom: 64px;/*memberi jarak pada bagian bawah sebesar 64px*/
+}
+.layout>*{min-width: 0;}/*membantu mencegah konten terlalu lebar sehingga menyebabkan masalah tata letak*/
+
+section{margin-bottom: 64px;}/*kode ini mengatur jarak luar bagian bawah setiap elemen */
+
+h2{/*untuk mengatur teks yang ada didalam h2*/
+    font-size: 2rem;/*ukuran font*/
+    color: #ffd23f;/*menyeting warna pada teks h2*/
+    margin-bottom: 12px;/*untuk mengatur jarak luar*/
+}
+
+h3{/*untuk mengatur teks yang ada didalam h3*/
+    font-size: 1.5rem;/*ukurann font*/
+    color: #904707;/*warna pada teks*/
+    margin-bottom: 12px;
+}
+.panel{/*memanggil class panel pada html*/
+    background: #24243f;/*mengatur warna background*/
+    border: 4px solid #f4f0e6;/*mengatur warna dan besar garis tepi kotak*/
+    box-shadow: 8px 8px 0 #000;/*memberikan bayangan pada kotak*/
+    padding: 24px;/*memberikan bagian jarak pada kotak*/
+}
+
+.avatar{/*memanggil class avatar pada html*/
+    width: 160px;/*mengatur lebar avatar 160px*/
+    height: 160px;/*mengatur tinggi avatar 160px*/
+    max-width: 100%;/*membatasi lebar agar tidak melebihi wadahnya*/
+    display: flex;/*mengaktifkan flexbox*/
+    align-items: center;/*memposisikan center secara vertikal*/
+    justify-content: center;/*memposisikan isi tengah sexara horizontal*/
+    margin-bottom: 24px;/*memberi jarak bawah*/
+    background: #5ee8a6;/*memberi background hijau mint*/
+    color: #14142b;/*memberi warna untuk teks yang ada di dalam avatar*/
+    border: 4px solid #f4f0e6;/*mengatur garis sebesar 4px berwarna putih*/
+    box-shadow: 8px 8px 0 #000;/*memberikan bayangan hitam*/
+    font-size: 3rem;/*font sebesar 3 rem*/
+    font-weight: 700;/*tebal font 700*/
+}
+.skills{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+.skill li{
+    padding: 8px 16px;
+    background: #24243f;
+    border: 4px solid #f4f0e6;
+    box-shadow: 4px 4px 0 #000;
+}
+.button{
+    display:inline-block;
+    max-width: 100%;
+    padding: 16px 24px;
+    background: #ffd23f;
+    color: #14142b;
+    border: 4px solid #f4f0e6;
+    box-shadow: 4px 4px 0 #000;
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.button:hover,/*warna awal tombol kuning*/
+.button:focus-visible {background: #5ee8a6;}/*ktika kursor disentuh berubah warna mmenjadi hijau mint*/
+
+.links{list-style: none;}/*memanggil class links dari html*/
+
+.links li { margin-bottom: 12px}/*untuk memberikan jarak bawah sebesar 12px*/
+
+.site-footer {/*untuk menampilkan kaki web*/
+    background: #1f1f3a;/*menyeting warna untuk latar belakang*/
+    border-top: 4px solid #f4f0e6;/*garis atas footer sebesar 4px*/
+    padding-top: 24px;/*untuk menyeting jarak bagian atas sebesar 24px*/
+    color: #c9c6d9;/*nyeting warna font*/
+}
+
+.site-footer p{margin-bottom: 0;}
+
+/*responsif*/
+@media(max-width: 760px){/*mengatur didalam hanya berlaku ketika lebar layar maksimal 760px*/
+    .layout {grid-template-columns: 1fr;}
+    .hero h1 {font-size: 2rem;}
+}
+
+@media (prefer-reduced-motion: reduce){
+    *{transition: none !important;}
+}
